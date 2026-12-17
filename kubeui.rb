@@ -5,21 +5,21 @@
 class Kubeui < Formula
   desc "Kubernetes monitoring and management UI"
   homepage "https://github.com/opengittr/kubeui"
-  version "0.5.1"
+  version "0.5.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/OpenGittr/kubeui/releases/download/v0.5.1/kubeui_darwin_amd64.tar.gz"
-      sha256 "b6f93fb382b3b7a6e3646533e9976def8830d302291b456aa23ad61db43a1ed2"
+      url "https://github.com/OpenGittr/kubeui/releases/download/v0.5.2/kubeui_darwin_amd64.tar.gz"
+      sha256 "feca48603d52a205816e0c70257c8f04fbd83d923b78b3828155bf9564fa3807"
 
       define_method(:install) do
         bin.install "kubeui"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/OpenGittr/kubeui/releases/download/v0.5.1/kubeui_darwin_arm64.tar.gz"
-      sha256 "f76e214e97bf43722133e38a6471448da2f4263dbc2634949eac5912ab17b36e"
+      url "https://github.com/OpenGittr/kubeui/releases/download/v0.5.2/kubeui_darwin_arm64.tar.gz"
+      sha256 "8bf5e9f16a3388f0a26c454b8784d503fe26dc5cfcecb89bd42d0f53d29b1ceb"
 
       define_method(:install) do
         bin.install "kubeui"
@@ -29,15 +29,15 @@ class Kubeui < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/OpenGittr/kubeui/releases/download/v0.5.1/kubeui_linux_amd64.tar.gz"
-      sha256 "f5773f3df21fb51a1a9dc77dc28d9c0e6ac5b29a7c5c02cf303df651656e632b"
+      url "https://github.com/OpenGittr/kubeui/releases/download/v0.5.2/kubeui_linux_amd64.tar.gz"
+      sha256 "dabe7fc6ea67c61476da36fc84c1505961da9374a054889a56d8a986a0c51dcb"
       define_method(:install) do
         bin.install "kubeui"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/OpenGittr/kubeui/releases/download/v0.5.1/kubeui_linux_arm64.tar.gz"
-      sha256 "0b6decca71a252940def959b679c484e3be753b8ccf95be3ef07ead799152f19"
+      url "https://github.com/OpenGittr/kubeui/releases/download/v0.5.2/kubeui_linux_arm64.tar.gz"
+      sha256 "b009474170d742ca737a5db5d2e1af3a1cf23b3398b8112730c3c16e4acd1acc"
       define_method(:install) do
         bin.install "kubeui"
       end
